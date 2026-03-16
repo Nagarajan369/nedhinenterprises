@@ -1,0 +1,131 @@
+.number-btn {
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.get-Quote {
+  text-decoration: none;
+  background-color: #0B2340;
+  color: rgb(230, 229, 229);
+  font-weight: bold;
+}
+
+#heroImageCurrent, #heroImageNext {
+   /* fixed this */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.clients-section {
+  background-color: #f2f6fa;   /* soft contrast from hero section */
+  overflow: hidden;
+}
+
+.logo-slider {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.logo-track {
+  display: flex;
+  width: calc(200%); /* double width for continuous scroll */
+  animation: scrollLeft 15s linear infinite;
+}
+
+.client-logo {
+  max-width: 160px;
+  height: auto;
+  margin: 0 40px;
+  filter: brightness(1);
+  transition: transform 0.3s ease;
+}
+
+.client-logo:hover {
+  transform: scale(1.05);
+}
+
+@keyframes scrollLeft {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.footer-section {
+  background-color: #4b5c6f; /* matches your navbar */
+}
+
+.footer-box {
+  background-color: #ffffff; /* slightly lighter for contrast */
+  border-radius: 15px;
+  color: #000000;
+  font-weight: bold;
+  font-size: 1.5rem;
+  line-height: 1.6;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+  padding: 25px 30px;   /* add more space inside */
+  word-wrap: break-word;
+}
+
+.footer-box p {
+  display: flex;
+  align-items: left;
+  flex-wrap: wrap;       /* text wraps nicely next to icon */
+  gap: 10px;             /* spacing between icon and text */
+  margin-bottom: 12px;
+  color: #000000;
+}
+
+.footer-box img {
+  vertical-align: middle;
+  transition: transform 0.3s ease;
+}
+
+.footer-box img:hover {
+  transform: scale(1.1);
+}
+
+.footer-section h4 {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .footer-box {
+    text-align: center;
+  }
+}
+
+.footer-section .row {
+  display: flex;
+  
+}
+
+about-box,
+.contact-box {
+  min-width: 520px;       /* your current size */
+}
+
+/* default: side by side on big screens */
+
+
+/* below 1208px → CONTACT US under ABOUT US */
+@media (max-width: 1208px) {
+  .footer-row {
+    flex-direction: column;   /* ABOUT first, CONTACT below */
+    align-items: center;
+    gap: 30px;
+  }
+
+  .footer-row > div {
+    width: 100%;
+    max-width: 900px;
+  }
+}
